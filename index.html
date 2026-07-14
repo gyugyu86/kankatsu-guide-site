@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韓活ガイド — サポート</title>
+<meta name="description" content="韓活ガイド — ソウル旅行キュレーションアプリ。サポートとお問い合わせ。">
+<style>
+  :root{
+    --bg:#F3F8FC; --card:#FFFFFF; --ink:#1E2A32; --sub:#5E7280; --line:#DCE7EE;
+    --accent:#0047A0; --accent-soft:#E4EEF8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#101820; --card:#182430; --ink:#EAF1F6; --sub:#93A6B3; --line:#26333E; --accent:#5B9BDB; --accent-soft:#1B2A38; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Segoe UI",Roboto,sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:720px; margin:0 auto; padding:0 22px}
+  header.hero{text-align:center; padding:72px 22px 40px}
+  .pin{width:56px;height:56px;margin:0 auto 14px;display:block}
+  h1{font-size:2.1rem; margin:.1em 0 .2em; letter-spacing:.01em; font-weight:700}
+  .tagline{color:var(--sub); font-size:1.05rem; margin:0}
+  .lead{font-size:1.05rem}
+  section{padding:26px 0; border-top:1px solid var(--line)}
+  section:first-of-type{border-top:none}
+  h2{font-size:1.15rem; margin:0 0 .6em; font-weight:700}
+  .cards{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:0; padding:0; list-style:none}
+  @media (max-width:520px){ .cards{grid-template-columns:1fr} }
+  .cards li{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:14px 16px}
+  .cards b{display:block; margin-bottom:2px}
+  .cards span{color:var(--sub); font-size:.92rem}
+  .faq{margin:0}
+  .faq dt{font-weight:600; margin-top:16px}
+  .faq dd{margin:.2em 0 0; color:var(--sub)}
+  .contact{background:var(--accent-soft); border-radius:18px; padding:20px 22px; text-align:center}
+  .contact a{color:var(--accent); font-weight:600; text-decoration:none; font-size:1.05rem; word-break:break-all}
+  a.btn{display:inline-block; color:var(--accent); text-decoration:none; font-weight:600}
+  footer{color:var(--sub); font-size:.86rem; text-align:center; padding:30px 22px 48px; border-top:1px solid var(--line)}
+  footer a{color:var(--sub)}
+  .lang{position:sticky; top:0; text-align:right; padding:10px 22px 0; max-width:720px; margin:0 auto}
+  .lang button{background:none;border:1px solid var(--line);color:var(--sub);border-radius:999px;padding:4px 12px;font:inherit;font-size:.82rem;cursor:pointer}
+  .lang button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  body:not(.en) [data-en]{display:none}
+  body.en [data-ja]{display:none}
+</style>
+</head>
+<body>
+  <div class="lang">
+    <button id="ja" class="on" onclick="setLang('ja')">日本語</button>
+    <button id="en" onclick="setLang('en')">EN</button>
+  </div>
+
+  <header class="hero">
+    <svg class="pin" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <path d="M32 4C19 4 9 14.2 9 26.8 9 42 32 60 32 60s23-18 23-33.2C55 14.2 45 4 32 4z" fill="var(--accent)"/>
+      <circle cx="32" cy="26" r="12" fill="#fff"/>
+    </svg>
+    <h1>韓活ガイド</h1>
+    <p class="tagline" data-ja>行く前に「なぜ」がわかる、韓国旅行キュレーションアプリ。</p>
+    <p class="tagline" data-en>Know "why" before you go — a Korea-travel curation app.</p>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <p class="lead" data-ja>韓活ガイドは、ソウル在住のキュレーターが実際に足を運び、本当に薦めたい場所だけを選び抜いた、日本人旅行者のための韓国旅行キュレーションアプリです。カフェ・ファッション・K-POP聖地の3ジャンルを、日本語のキュレーターコメント付きで紹介します。</p>
+      <p class="lead" data-en>Kankatsu Guide is a Korea-travel curation app for Japanese travelers, built by a Seoul-based curator who visits every spot in person. Cafes, fashion, and K-pop landmarks — each with a Japanese curator comment.</p>
+    </section>
+
+    <section>
+      <h2 data-ja>できること</h2><h2 data-en>What it does</h2>
+      <ul class="cards">
+        <li><b data-ja>3ジャンル厳選</b><b data-en>3 curated genres</b><span data-ja>カフェ・ファッション・K-POP聖地。</span><span data-en>Cafes, fashion, K-pop spots.</span></li>
+        <li><b data-ja>キュレーターコメント</b><b data-en>Curator comments</b><span data-ja>なぜ行くべきか、何を頼むべきかまで。</span><span data-en>Why to go, what to order.</span></li>
+        <li><b data-ja>NAVER Map連携</b><b data-en>NAVER Map links</b><span data-ja>現地標準の地図アプリへワンタップ。</span><span data-en>One tap to Korea's standard map app.</span></li>
+        <li><b data-ja>端末内保存のみ</b><b data-en>On-device only</b><span data-ja>ログイン不要。ブックマークは端末に保存。</span><span data-en>No login. Bookmarks stay on your device.</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 data-ja>サポート・お問い合わせ</h2><h2 data-en>Support & contact</h2>
+      <p data-ja>ご質問・ご要望・不具合のご報告は、下記までお気軽にご連絡ください。</p>
+      <p data-en>For questions, requests, or bug reports, please reach us at:</p>
+      <div class="contact">
+        <a href="mailto:eumingyu@gmail.com">eumingyu@gmail.com</a>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-ja>よくある質問</h2><h2 data-en>FAQ</h2>
+      <dl class="faq">
+        <dt data-ja>会員登録は必要ですか？</dt><dt data-en>Do I need an account?</dt>
+        <dd data-ja>不要です。本アプリにログイン機能はなく、すべての機能を登録なしで使えます。</dd>
+        <dd data-en>No. The app has no login — every feature works without registration.</dd>
+
+        <dt data-ja>ブックマークはどこに保存されますか？</dt><dt data-en>Where are bookmarks saved?</dt>
+        <dd data-ja>お使いの端末内にのみ保存されます。外部サーバーには送信されません。アプリを削除すると消えます。</dd>
+        <dd data-en>Only on your own device — never sent to any server. Deleting the app removes them.</dd>
+
+        <dt data-ja>スポット情報が更新されないことがあります</dt><dt data-en>Spot info seems out of date?</dt>
+        <dd data-ja>設定画面から「今すぐ更新」を実行すると、最新のスポット・コース情報を取得します。オフラインでも既存データで動作します。</dd>
+        <dd data-en>Use "Update now" in Settings to fetch the latest spots and courses. The app works fully offline with existing data.</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <p><a class="btn" href="privacy.html" data-ja>プライバシーポリシー</a><a class="btn" href="privacy.html" data-en>Privacy Policy</a></p>
+    <p>© 2026 韓活ガイド</p>
+  </footer>
+
+<script>
+  function setLang(l){
+    document.body.classList.toggle('en', l==='en');
+    document.documentElement.lang = l;
+    document.getElementById('ja').classList.toggle('on', l==='ja');
+    document.getElementById('en').classList.toggle('on', l==='en');
+  }
+</script>
+</body>
+</html>
